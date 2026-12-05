@@ -1,3 +1,7 @@
+---
+title: GeekShield MK
+---
+
 # GeekShield MK
 
 GeekShield MK - это контроллер для управления блоками Mould King 4.0 и 6.0 и моторами GeekServo при помощи геймпада.

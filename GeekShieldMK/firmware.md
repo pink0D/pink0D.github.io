@@ -1,3 +1,7 @@
+---
+title: Обновление прошивки GeekShield
+---
+
 # Обновление прошивки GeekShield
 
 Готовые прошивки, которые можно сразу загрузить в контроллер, можно скачать тут: [GeekShield releases](https://github.com/pink0D/GeekShield/releases)

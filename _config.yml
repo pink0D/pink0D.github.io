@@ -5,4 +5,4 @@ kramdown:
 plugins:
   - jemoji
 titles_from_headings:
-  enabled: true
+  enabled: false
