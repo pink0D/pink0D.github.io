@@ -129,7 +129,7 @@ GeekServo подключаются непосредственно к контр�
 
 Материалы на эту тему:
 
-- https://github.com/pink0D/GeekShield/wiki/Arduino-IDE-configuration
-- https://github.com/pink0D/GeekShield/tree/main/examples/GeekShieldMK
+- [https://github.com/pink0D/GeekShield/wiki/Arduino-IDE-configuration](https://github.com/pink0D/GeekShield/wiki/Arduino-IDE-configuration)
+- [https://github.com/pink0D/GeekShield/tree/main/examples/GeekShieldMK](https://github.com/pink0D/GeekShield/tree/main/examples/GeekShieldMK)
 
 
