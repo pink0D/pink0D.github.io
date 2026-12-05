@@ -1,1 +1,5 @@
-markdown: GFM
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+title: null

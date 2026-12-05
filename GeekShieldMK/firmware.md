@@ -11,6 +11,6 @@
 5. Выберите скачанный файл с прошивкой и нажмите **Program** для старта загрузки в контроллер
 6. После завершения загрузки контроллер можно отключить от USB порта
 
-![image](assets/web/web1.png)
-![image](assets/web/web2.png)
-![image](assets/web/web3.png)
+![image](assets/web1.png)
+![image](assets/web2.png)
+![image](assets/web3.png)
