@@ -6,3 +6,5 @@ plugins:
   - jemoji
 titles_from_headings:
   enabled: false
+title: null
+name: ""
