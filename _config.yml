@@ -2,8 +2,7 @@ markdown: kramdown
 highlighter: rouge
 kramdown:
   input: GFM
-title: false
 plugins:
   - jemoji
 titles_from_headings:
-  enabled: false
+  enabled: true
