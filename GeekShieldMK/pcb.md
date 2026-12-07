@@ -75,3 +75,6 @@ ESP32 ставится сверху на плату GeekShield MK с соблю�
 
 [![Alt text](assets/pcb/p8.jpg)](assets/pcb/pcb8.jpg)
 
+# Прошивка
+
+[Инструкция по загрузке прошивки](firmware.md)
