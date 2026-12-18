@@ -73,6 +73,8 @@ ESP32 ставится сверху на плату GeekShield MK с соблю�
 
 На финальном этапе маркерами наносится обозначение GVS-контактов серво.
 
+[![Alt text](assets/pcb/p12.jpg)](assets/pcb/pcb12.jpg)
+[![Alt text](assets/pcb/p14.jpg)](assets/pcb/pcb14.jpg)
 [![Alt text](assets/pcb/p8.jpg)](assets/pcb/pcb8.jpg)
 
 # Прошивка
